@@ -1,0 +1,11 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw GEO downloads (re-downloaded by the notebook; several exceed GitHub's 100 MB limit)
+geo_cache/
+
+# Preprocessed per-cohort matrices (regenerated from GEO by the notebook)
+results/*/data.npz

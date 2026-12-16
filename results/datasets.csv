@@ -1,0 +1,8 @@
+dataset,task,status,tissue,platform,label_field,n_before,n_after,probes,log2,annotated,covariates
+GSE33000,AD vs control,"SKIPPED: GSE33000: none of ['disease status', 'disease state'] found.",,,,,,,,,
+GSE132903,AD vs control,OK,brain,GPL10558,diagnosis,97/98,97/97,20000.0,False,81%,"sex=male, expired_age (years)"
+GSE63060,AD vs control,OK,blood,GPL6947,status,145/104,104/104,20000.0,False,80%,"age, gender=Male, included in case -control study=yes"
+GSE63061,AD vs control,OK,blood,GPL10558,status,139/134,134/134,20000.0,False,77%,"age, gender=Male, included in case -control study=yes"
+GSE99039,Parkinson's vs control,OK,blood,GPL570,disease label,205/233,205/205,20000.0,False,85%,moca score
+GSE37250,Active vs latent TB,OK,blood,GPL10558,disease state,195/167,167/167,20000.0,True,71%,"hiv status=HIV positive, geographical region=South Africa"
+GSE25066,Breast cancer pCR vs RD,OK,tumour,GPL96,pathologic_response_pcr_rd,99/389,99/99,20000.0,False,95%,"age_years, drfs_1_event_0_censored=1, drfs_even_time_years, esr1_status=P, erbb2_status=P, chemosensitivity_prediction=Rx Sensitive, ggi_class=Low, dlda30_prediction=pCR, rcb_0_i_prediction=RCB-II/III"

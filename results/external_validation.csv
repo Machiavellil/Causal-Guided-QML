@@ -1,0 +1,4 @@
+signature,tested_on,model,genes,balanced_accuracy
+GSE63060,GSE63061,Classical SVM,12,0.663 ± 0.051
+GSE63060,GSE63061,"QSVM (reps=2, full)",12,0.671 ± 0.040
+GSE63060,GSE63061,vs random gene sets,12,0.668 vs null 0.579; p = 0.010
